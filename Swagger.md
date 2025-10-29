@@ -1,5 +1,3 @@
-# Swagger - Documentação da API
-
 ## 📝 Sobre o Swagger
 
 O Swagger é uma ferramenta de documentação interativa da API que permite visualizar e testar todos os endpoints diretamente no navegador.
