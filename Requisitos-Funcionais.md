@@ -16,10 +16,3 @@ Os Requisitos Funcionais foram definidos com base na análise da estrutura da AP
 | **RF05** | **Processamento de Pagamentos** | O sistema deve permitir o registro de pagamentos para despesas (fixas ou variáveis). O pagamento deve deduzir o valor da receita disponível do usuário e atualizar o status da despesa automaticamente. | 🔴 Alta |
 | **RF06** | **Consulta de Pagamentos** | O sistema deve permitir consultar pagamentos por usuário, por despesa, por período ou visualizar todos os pagamentos. Deve também permitir excluir pagamentos. | 🟡 Média |
 | **RF07** | **Dashboard e Relatórios Financeiros** | O sistema deve fornecer um dashboard visual e relatórios em JSON com resumo financeiro completo, incluindo totais de despesas fixas, variáveis, receitas, pagamentos realizados e situação financeira final. | 🟡 Média |
-
----
-
-## 📊 Distribuição por Prioridade
-
-- **Alta Prioridade**: 5 requisitos (RF01 a RF05)
-- **Média Prioridade**: 2 requisitos (RF06 e RF07)
