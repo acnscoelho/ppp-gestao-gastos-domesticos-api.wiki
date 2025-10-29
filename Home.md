@@ -1,9 +1,20 @@
-<div align="center">
+# 💰 API de Gestão de Gastos Domésticos - Wiki
 
-### Gestão de Gastos Domésticos API - Wiki
+Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Plano de Testes**, **Casos de Teste** e acesso rápido ao **Swagger** e **Dashboard**.
 
-[![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
-[![Express](https://img.shields.io/badge/Express-4.18+-blue.svg)](https://expressjs.com/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+---
 
-</div>
+## 📚 Navegação
+
+* [Home](./Home)
+* [Requisitos](./Requisitos)
+  * [Requisitos Funcionais](./Requisitos-Funcionais)
+  * [Requisitos Não Funcionais](./Requisitos-Não-Funcionais)
+* [Plano de Testes](./Plano-de-Testes)
+* [Casos de Teste](./Casos-de-Teste)
+* [Swagger](./Swagger)
+* [Dashboard](./Dashboard)
+* [Histórico de Defeitos](./Histórico-de-Defeitos)
+
+🌸 Projeto de portfólio desenvolvido durante a **Mentoria 2.0 de Júlio de Lima**.
+<img width="1536" height="1024" alt="Mentoria API para Gestão Financeira" src="https://github.com/user-attachments/assets/03c0c649-ad9b-4e97-bb57-512c112d5892" />
