@@ -2,6 +2,8 @@
 * [[Requisitos]]
   * [[Requisitos Funcionais]]
   * [[Requisitos Não Funcionais]]
+* [[Épicos e User Stories]]
+* [[Critérios de Aceite]]
 * [[Plano de Testes]]
 * [[Casos de Teste]]
 * [[Swagger]]
