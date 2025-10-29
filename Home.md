@@ -1,5 +1,5 @@
-# API de Gestão de Gastos Domésticos - Wiki
-Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Plano de Testes**, **Casos de Teste** e acesso rápido ao **Swagger** e **Dashboard**.
+## API de Gestão de Gastos Domésticos - Wiki
+## Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Plano de Testes**, **Casos de Teste** e acesso rápido ao **Swagger** e **Dashboard**.
 * [Home](./Home)
 * [Requisitos](./Requisitos)
   * [Requisitos Funcionais](./Requisitos-Funcionais)
