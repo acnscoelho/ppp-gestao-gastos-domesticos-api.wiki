@@ -62,14 +62,3 @@ Os Requisitos Não Funcionais (RNF) definem as características de qualidade do 
 ### RNF05 - Capacidade
 - Suporte a 1000 requisições simultâneas
 - Arquitetura escalável
-
----
-
-## 🔗 Próximos Passos
-
-- Ver [Requisitos Funcionais](./Requisitos-Funcionais)
-- Ver [Plano de Testes](./Plano-de-Testes)
-
----
-
-[← Voltar para Requisitos](./Requisitos) | [← Voltar para Home](./Home)
