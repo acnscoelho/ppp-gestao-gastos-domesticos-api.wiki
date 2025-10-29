@@ -6,4 +6,4 @@
 * [[Casos de Teste]]
 * [[Swagger]]
 * [[Dashboard]]
-* [[Histórico de Defeitos]]
+* [Histórico de Bugs](https://github.com/anaclaudiacoelho/api-gastos-domesticos/issues)
