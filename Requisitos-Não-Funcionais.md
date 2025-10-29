@@ -20,32 +20,3 @@ Os Requisitos Não Funcionais (RNF) definem as características de qualidade do 
 | **RNF10** | **Manutenibilidade** | Código Limpo | O código deve seguir padrões de Clean Code | 🟡 Média |
 | **RNF11** | **Manutenibilidade** | Arquitetura MVC | O sistema deve seguir o padrão MVC (Model-View-Controller) | 🟡 Média |
 | **RNF12** | **Compatibilidade** | Cross-Platform | A API deve funcionar em Windows, Linux e macOS | 🟡 Média |
-
----
-
-## 🔒 Detalhamento - Segurança
-
-### RNF01 - Autenticação JWT
-- Uso de jsonwebtoken
-- Token válido por 24 horas
-- Validação em middleware authenticateToken
-
-### RNF02 - Criptografia de Senhas
-- Algoritmo bcrypt com salt rounds = 10
-- Apenas hash é armazenado
-
-### RNF03 - Proteção de Rotas
-- **Rotas Públicas**: /register, /login, /health
-- **Rotas Protegidas**: Criação, atualização e exclusão
-
----
-
-## ⚡ Detalhamento - Performance
-
-### RNF04 - Tempo de Resposta
-- Alvo: < 500ms para 95% das requisições
-- Logs de tempo de resposta
-
-### RNF05 - Capacidade
-- Suporte a 1000 requisições simultâneas
-- Arquitetura escalável
