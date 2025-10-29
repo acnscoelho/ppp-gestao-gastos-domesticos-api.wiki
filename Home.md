@@ -9,6 +9,6 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
 * [[Casos de Teste]]
 * [[Swagger]]
 * [[Dashboard]]
-* [[Histórico de Defeitos]]
+* [Histórico de Defeitos]()
 
 🌸 Projeto de portfólio desenvolvido durante a **Mentoria 2.0 de Júlio de Lima**.
