@@ -9,6 +9,6 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
 * [[Casos de Teste]]
 * [[Swagger]]
 * [[Dashboard]]
-* [Histórico de Bugs](https://github.com/anaclaudiacoelho/api-gastos-domesticos/issues)
+* [Histórico de Bugs](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/issues)
 
 🌸 Projeto de portfólio desenvolvido durante a **Mentoria 2.0 de Júlio de Lima**.
