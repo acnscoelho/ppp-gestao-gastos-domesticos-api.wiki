@@ -1,4 +1,4 @@
-# Requisitos Funcionais
+# [Requisitos Funcionais]
 
 ## 📝 Contexto
 
@@ -24,14 +24,3 @@ Os Requisitos Funcionais foram definidos com base na análise da estrutura da AP
 
 - **Alta Prioridade**: 5 requisitos (RF01 a RF05)
 - **Média Prioridade**: 2 requisitos (RF06 e RF07)
-
----
-
-## 🔗 Próximos Passos
-
-- Ver [Requisitos Não Funcionais](./Requisitos-Não-Funcionais)
-- Ver [Plano de Testes](./Plano-de-Testes)
-
----
-
-[← Voltar para Requisitos](./Requisitos) | [← Voltar para Home](./Home)
