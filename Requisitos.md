@@ -1,2 +1,2 @@
-> [Requisitos Funcionais](url)
-> [Requisitos Não Funcionais](url)
+* [Requisitos Funcionais](url)
+* [Requisitos Não Funcionais](url)
