@@ -1,7 +1,3 @@
-# Dashboard Visual
-
-## 📝 Sobre o Dashboard
-
 O Dashboard é uma interface visual desenvolvida em HTML/CSS/JavaScript que apresenta um resumo financeiro completo com gráficos e tabelas interativas.
 
 ---
