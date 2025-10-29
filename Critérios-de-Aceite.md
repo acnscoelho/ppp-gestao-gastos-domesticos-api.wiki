@@ -1,6 +1,6 @@
 ## 📝 Contexto
 
-Os Critérios de Aceite foram definidos para cada User Story identificada nos [Épicos e User Stories](./2.Épicos-e-User-Stories). Cada critério segue o formato **Given-When-Then** (Dado-Quando-Então) para facilitar a automação de testes.
+Os Critérios de Aceite foram definidos para cada User Story identificada nos [[Épicos e User Stories]]. Cada critério segue o formato **Given-When-Then** (Dado-Quando-Então) para facilitar a automação de testes.
 
 ---
 
