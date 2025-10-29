@@ -1,5 +1,3 @@
-# Requisitos Não Funcionais
-
 ## 📝 Contexto
 
 Os Requisitos Não Funcionais (RNF) definem as características de qualidade do sistema, como performance, segurança, usabilidade e manutenibilidade.
@@ -22,17 +20,6 @@ Os Requisitos Não Funcionais (RNF) definem as características de qualidade do 
 | **RNF10** | **Manutenibilidade** | Código Limpo | O código deve seguir padrões de Clean Code | 🟡 Média |
 | **RNF11** | **Manutenibilidade** | Arquitetura MVC | O sistema deve seguir o padrão MVC (Model-View-Controller) | 🟡 Média |
 | **RNF12** | **Compatibilidade** | Cross-Platform | A API deve funcionar em Windows, Linux e macOS | 🟡 Média |
-
----
-
-## 📊 Distribuição por Categoria
-
-- **Segurança**: 3 requisitos
-- **Performance**: 2 requisitos
-- **Usabilidade**: 2 requisitos
-- **Confiabilidade**: 2 requisitos
-- **Manutenibilidade**: 2 requisitos
-- **Compatibilidade**: 1 requisito
 
 ---
 
