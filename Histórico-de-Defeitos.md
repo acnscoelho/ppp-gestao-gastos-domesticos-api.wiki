@@ -64,15 +64,3 @@ Esta página documenta todos os defeitos encontrados durante os testes da API, i
 | **Solução** | Como foi corrigido |
 | **Data Resolução** | DD/MM/YYYY |
 | **Testado Por** | Nome |
-```
-
----
-
-## 🔗 Links Relacionados
-
-- Ver [Casos de Teste](./Casos-de-Teste)
-- Ver [Plano de Testes](./Plano-de-Testes)
-
----
-
-[← Voltar para Home](./Home)
