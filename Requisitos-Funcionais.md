@@ -1,4 +1,3 @@
-# Requisitos Funcionais
 
 ## 📝 Contexto
 
