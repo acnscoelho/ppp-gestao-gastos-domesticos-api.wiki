@@ -6,4 +6,4 @@
 * [[Casos de Teste]]
 * [[Swagger]]
 * [[Dashboard]]
-* [Histórico de Bugs](https://github.com/anaclaudiacoelho/api-gastos-domesticos/issues)
+* [Histórico de Bugs](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/issues)
