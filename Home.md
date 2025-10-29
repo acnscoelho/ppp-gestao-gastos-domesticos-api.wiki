@@ -5,6 +5,8 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
 * [[Requisitos]]
   * [[Requisitos Funcionais]]
   * [[Requisitos Não Funcionais]]
+* [[Épicos e User Stories]]
+* [[Critérios de Aceite]]
 * [[Plano de Testes]]
 * [[Casos de Teste]]
 * [[Swagger]]
