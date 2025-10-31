@@ -23,11 +23,11 @@ _Baseado na ISO-29119-3_
 
 | Código | Descrição | Esforço |
 |---------|------------|----------|
-| US01 | Como usuário não cadastrado, eu quero me registrar no sistema para poder acessar as funcionalidades de gestão financeira. | Alta |
-| US02 | Como usuário cadastrado, eu quero fazer login no sistema para acessar minha conta de forma segura. | Alta |
-| US03 | Como usuário autenticado, eu quero visualizar meu perfil para verificar meus dados cadastrais. | Média |
-| US04 | Como usuário autenticado, eu quero atualizar meu perfil para manter meus dados atualizados. | Média |
-| US05 | Como usuário autenticado, eu quero excluir minha conta para remover permanentemente meus dados do sistema. | Baixa |
+| US01 | Como usuário não cadastrado, eu quero me registrar no sistema para poder acessar as funcionalidades de gestão financeira. | Alto |
+| US02 | Como usuário cadastrado, eu quero fazer login no sistema para acessar minha conta de forma segura. | Alto |
+| US03 | Como usuário autenticado, eu quero visualizar meu perfil para verificar meus dados cadastrais. | Médio |
+| US04 | Como usuário autenticado, eu quero atualizar meu perfil para manter meus dados atualizados. | Médio |
+| US05 | Como usuário autenticado, eu quero excluir minha conta para remover permanentemente meus dados do sistema. | Baixo |
 
 ---
 
@@ -35,11 +35,11 @@ _Baseado na ISO-29119-3_
 
 | Código | Descrição | Esforço |
 |---------|------------|----------|
-| US06 | Como usuário autenticado, eu quero cadastrar uma despesa fixa para registrar despesas mensais recorrentes (ex: aluguel, internet, etc). | Alta |
-| US07 | Como usuário, eu quero listar todas as despesas fixas para visualizar todas as despesas fixas cadastradas no sistema. | Alta |
-| US08 | Como usuário, eu quero visualizar detalhes de uma despesa fixa para ver informações completas de uma despesa específica. | Média |
-| US09 | Como usuário autenticado, eu quero atualizar uma despesa fixa para corrigir ou modificar informações de uma despesa existente. | Média |
-| US10 | Como usuário autenticado, eu quero excluir uma despesa fixa para remover despesas que não são mais necessárias. | Baixa |
+| US06 | Como usuário autenticado, eu quero cadastrar uma despesa fixa para registrar despesas mensais recorrentes (ex: aluguel, internet, etc). | Alto |
+| US07 | Como usuário, eu quero listar todas as despesas fixas para visualizar todas as despesas fixas cadastradas no sistema. | Alto |
+| US08 | Como usuário, eu quero visualizar detalhes de uma despesa fixa para ver informações completas de uma despesa específica. | Médio |
+| US09 | Como usuário autenticado, eu quero atualizar uma despesa fixa para corrigir ou modificar informações de uma despesa existente. | Médio |
+| US10 | Como usuário autenticado, eu quero excluir uma despesa fixa para remover despesas que não são mais necessárias. | Baixo |
 
 ---
 
@@ -48,10 +48,10 @@ _Baseado na ISO-29119-3_
 | Código | Descrição | Esforço |
 |---------|------------|----------|
 | US11 | Como usuário autenticado, eu quero cadastrar uma despesa variável para registrar despesas não recorrentes ou com valores variáveis (ex: alimentação, transporte). | Alta |
-| US12 | Como usuário, eu quero listar todas as despesas variáveis para visualizar todas as despesas variáveis cadastradas no sistema. | Alta |
-| US13 | Como usuário, eu quero visualizar detalhes de uma despesa variável para ver informações completas de uma despesa específica. | Média |
-| US14 | Como usuário autenticado, eu quero atualizar uma despesa variável para corrigir ou modificar informações de uma despesa existente. | Média |
-| US15 | Como usuário autenticado, eu quero excluir uma despesa variável para remover despesas que não são mais necessárias. | Baixa |
+| US12 | Como usuário, eu quero listar todas as despesas variáveis para visualizar todas as despesas variáveis cadastradas no sistema. | Alto |
+| US13 | Como usuário, eu quero visualizar detalhes de uma despesa variável para ver informações completas de uma despesa específica. | Médio |
+| US14 | Como usuário autenticado, eu quero atualizar uma despesa variável para corrigir ou modificar informações de uma despesa existente. | Médio |
+| US15 | Como usuário autenticado, eu quero excluir uma despesa variável para remover despesas que não são mais necessárias. | Baixo |
 
 ---
 
@@ -59,11 +59,11 @@ _Baseado na ISO-29119-3_
 
 | Código | Descrição | Esforço |
 |---------|------------|----------|
-| US16 | Como usuário autenticado, eu quero cadastrar minha receita mensal para registrar quanto dinheiro tenho disponível para gastos. | Alta |
-| US17 | Como usuário autenticado, eu quero visualizar minha receita para ver quanto tenho disponível, quanto já usei e meu histórico. | Alta |
-| US18 | Como usuário autenticado, eu quero atualizar minha receita para corrigir o valor atual ou registrar nova entrada de dinheiro. | Média |
-| US19 | Como usuário autenticado, eu quero excluir minha receita para remover o registro quando não tiver mais valores utilizados. | Baixa |
-| US20 | Como usuário autenticado, eu quero visualizar resumo da minha receita para ver estatísticas e informações consolidadas. | Média |
+| US16 | Como usuário autenticado, eu quero cadastrar minha receita mensal para registrar quanto dinheiro tenho disponível para gastos. | Alto |
+| US17 | Como usuário autenticado, eu quero visualizar minha receita para ver quanto tenho disponível, quanto já usei e meu histórico. | Alto |
+| US18 | Como usuário autenticado, eu quero atualizar minha receita para corrigir o valor atual ou registrar nova entrada de dinheiro. | Médio |
+| US19 | Como usuário autenticado, eu quero excluir minha receita para remover o registro quando não tiver mais valores utilizados. | Baixo |
+| US20 | Como usuário autenticado, eu quero visualizar resumo da minha receita para ver estatísticas e informações consolidadas. | Médio |
 
 ---
 
@@ -71,11 +71,11 @@ _Baseado na ISO-29119-3_
 
 | Código | Descrição | Esforço |
 |---------|------------|----------|
-| US21 | Como usuário autenticado, eu quero registrar um pagamento para uma despesa fixa para marcar que paguei total ou parcialmente uma despesa. | Alta |
-| US22 | Como usuário autenticado, eu quero registrar um pagamento para uma despesa variável para marcar que paguei total ou parcialmente uma despesa. | Alta |
-| US23 | Como usuário autenticado, eu quero que o sistema deduza automaticamente o valor pago da minha receita disponível para manter controle preciso do dinheiro disponível. | Alta |
-| US24 | Como usuário autenticado, eu quero que o sistema atualize o status da despesa automaticamente para saber quando uma despesa está pendente, parcialmente paga ou totalmente paga. | Alta |
-| US25 | Como usuário autenticado, eu quero ser impedido de fazer pagamentos sem receita suficiente para evitar inconsistências financeiras. | Alta |
+| US21 | Como usuário autenticado, eu quero registrar um pagamento para uma despesa fixa para marcar que paguei total ou parcialmente uma despesa. | Alto |
+| US22 | Como usuário autenticado, eu quero registrar um pagamento para uma despesa variável para marcar que paguei total ou parcialmente uma despesa. | Alto |
+| US23 | Como usuário autenticado, eu quero que o sistema deduza automaticamente o valor pago da minha receita disponível para manter controle preciso do dinheiro disponível. | Alto |
+| US24 | Como usuário autenticado, eu quero que o sistema atualize o status da despesa automaticamente para saber quando uma despesa está pendente, parcialmente paga ou totalmente paga. | Alto |
+| US25 | Como usuário autenticado, eu quero ser impedido de fazer pagamentos sem receita suficiente para evitar inconsistências financeiras. | Alto |
 
 ---
 
@@ -83,11 +83,11 @@ _Baseado na ISO-29119-3_
 
 | Código | Descrição | Esforço |
 |---------|------------|----------|
-| US26 | Como usuário, eu quero listar todos os pagamentos para visualizar histórico completo de pagamentos. | Média |
-| US27 | Como usuário autenticado, eu quero visualizar meus pagamentos para ver apenas os pagamentos que realizei. | Média |
-| US28 | Como usuário, eu quero visualizar pagamentos de uma despesa específica para ver histórico de pagamentos de uma despesa. | Média |
-| US29 | Como usuário, eu quero visualizar resumo de pagamentos para ver estatísticas como total pago, média de pagamentos, etc. | Baixa |
-| US30 | Como usuário autenticado, eu quero excluir um pagamento para corrigir erros de lançamento. | Baixa |
+| US26 | Como usuário, eu quero listar todos os pagamentos para visualizar histórico completo de pagamentos. | Médio |
+| US27 | Como usuário autenticado, eu quero visualizar meus pagamentos para ver apenas os pagamentos que realizei. | Médio |
+| US28 | Como usuário, eu quero visualizar pagamentos de uma despesa específica para ver histórico de pagamentos de uma despesa. | Médio |
+| US29 | Como usuário, eu quero visualizar resumo de pagamentos para ver estatísticas como total pago, média de pagamentos, etc. | Baixo |
+| US30 | Como usuário autenticado, eu quero excluir um pagamento para corrigir erros de lançamento. | Baixo |
 
 ---
 
@@ -95,10 +95,10 @@ _Baseado na ISO-29119-3_
 
 | Código | Descrição | Esforço |
 |---------|------------|----------|
-| US31 | Como usuário, eu quero visualizar um dashboard visual para ter uma visão geral das minhas finanças com gráficos e tabelas. | Média |
-| US32 | Como usuário, eu quero visualizar resumo financeiro completo para ver totais de despesas fixas, variáveis, receitas e situação final. | Alta |
-| US33 | Como usuário, eu quero visualizar despesas por tipo para filtrar e ver apenas despesas fixas ou apenas variáveis. | Média |
-| US34 | Como usuário, eu quero obter dados do dashboard via API para integrar com outras aplicações ou fazer atualizações dinâmicas. | Baixa |
+| US31 | Como usuário, eu quero visualizar um dashboard visual para ter uma visão geral das minhas finanças com gráficos e tabelas. | Médio |
+| US32 | Como usuário, eu quero visualizar resumo financeiro completo para ver totais de despesas fixas, variáveis, receitas e situação final. | Alto |
+| US33 | Como usuário, eu quero visualizar despesas por tipo para filtrar e ver apenas despesas fixas ou apenas variáveis. | Médio |
+| US34 | Como usuário, eu quero obter dados do dashboard via API para integrar com outras aplicações ou fazer atualizações dinâmicas. | Baixo |
 
 ---
 
