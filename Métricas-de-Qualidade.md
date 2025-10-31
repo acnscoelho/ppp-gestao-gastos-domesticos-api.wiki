@@ -10,7 +10,7 @@ As métricas a seguir são utilizadas para acompanhar a qualidade do produto e d
 | **Média** | Há alternativa ou contorno possível; impacto moderado. | Erro ao gerar relatório alternativo. | Corrigir em até 3 dias. |
 | **Baixa** | Impacto visual, cosmético ou de usabilidade. | Alinhamento incorreto de um botão. | Corrigir quando possível. |
 
-> ⚠️ **Atenção:** monitore casos com **Alta Severidade e Baixa Prioridade** — isso precisa ser discutido com o time para alinhamento de risco e impacto.
+>**Atenção:** monitore casos com **Alta Severidade e Baixa Prioridade** — isso precisa ser discutido com o time para alinhamento de risco e impacto.
 
 ---
 
