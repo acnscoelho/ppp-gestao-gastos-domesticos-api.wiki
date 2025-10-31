@@ -47,7 +47,7 @@ _Baseado na ISO-29119-3_
 
 | Código | Descrição | Esforço |
 |---------|------------|----------|
-| US11 | Como usuário autenticado, eu quero cadastrar uma despesa variável para registrar despesas não recorrentes ou com valores variáveis (ex: alimentação, transporte). | Alta |
+| US11 | Como usuário autenticado, eu quero cadastrar uma despesa variável para registrar despesas não recorrentes ou com valores variáveis (ex: alimentação, transporte). | Alto |
 | US12 | Como usuário, eu quero listar todas as despesas variáveis para visualizar todas as despesas variáveis cadastradas no sistema. | Alto |
 | US13 | Como usuário, eu quero visualizar detalhes de uma despesa variável para ver informações completas de uma despesa específica. | Médio |
 | US14 | Como usuário autenticado, eu quero atualizar uma despesa variável para corrigir ou modificar informações de uma despesa existente. | Médio |
