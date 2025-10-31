@@ -6,4 +6,4 @@ A história de usuário é considerada **pronta para desenvolvimento e testes** 
 - [ ] Dependências e integrações foram identificadas
 - [ ] Dados de teste estão definidos
 - [ ] Impactos de segurança e performance foram analisados
-- [X] Mockups e endpoints (se aplicável) estão disponíveis
+- [X] Especificação de APIs (como Swagger) está pronta, se aplicável
