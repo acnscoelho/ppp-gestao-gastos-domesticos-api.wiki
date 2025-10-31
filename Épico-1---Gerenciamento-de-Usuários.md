@@ -1,2 +1,5 @@
 * [[US01 - Registro de Usuário]]
 * [[US02 - Login de Usuário]]
+* [[US03 - Visualizar Perfil]]
+* [[US04 - Atualizar Perfil]]
+* [[US05 - Excluir Conta]]
