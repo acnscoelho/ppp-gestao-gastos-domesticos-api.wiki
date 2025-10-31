@@ -1,1 +1,5 @@
-# Em desenvolvimento
+* [[Casos de Testes - US01 - Registro de Usuário]]
+* [[Casos de Testes - US02 - Login de Usuário]]
+* [[Casos de Testes - US03 - Visualizar Perfil]]
+* [[Casos de Testes - US04 - Atualizar Perfil]]
+* [[Casos de Testes - US05 - Excluir Conta]]
