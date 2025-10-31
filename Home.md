@@ -9,6 +9,7 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
 * [[Critérios de Aceite]]
 * [[Definition of Ready (DoR)]]
 * [[Plano de Testes]]
+  * [[Relatórios de Sessão]]
 * [[Casos de Teste]]
 * [[Testes Automatizados]]
   * [[Pipeline]]
