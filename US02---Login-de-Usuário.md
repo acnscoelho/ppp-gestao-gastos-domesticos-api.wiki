@@ -9,7 +9,7 @@
 ### Passos
 
 **DADO** que sou um usuário não cadastrado  
-**QUANDO** eu envio uma requisição POST para `/api/users/register` com `name`, `email` e `password` válidos  
+**QUANDO** eu envio uma requisição **POST** para `/api/users/register` com `name`, `email` e `password` válidos  
 **ENTÃO** o sistema deve criar minha conta, retornar meus dados (sem senha) e um token JWT  
 
 **Pós-Condições:** Usuário criado com sucesso
@@ -73,12 +73,11 @@
 ### Passos
 
 **DADO** que sou um usuário não cadastrado  
-**QUANDO** eu envio uma requisição POST para /api/users/register com name, email e password 
-**E** o campo name infomado é: “<script>alert('xss')</script>” 
-**ENTÃO** o sistema deve retornar erro 400
-**E** não executar o script
+**QUANDO** eu envio uma requisição **POST** para `/api/users/register` com `name`, `email` e `password`  
+**E** o campo `name` informado é: `<script>alert('xss')</script>`  
+**ENTÃO** o sistema deve retornar erro **400**  
+**E** não executar o script  
 
 **Pós-Condições:** Usuário não cadastrado
 
 ---
-
