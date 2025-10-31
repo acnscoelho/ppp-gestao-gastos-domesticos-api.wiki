@@ -6,12 +6,9 @@
 ---
 
 ### Passos
-
-| Critério | Descrição |
-|-----------|------------|
-| **CA02.1** | **DADO** que sou um usuário cadastrado<br>**QUANDO** eu envio uma requisição POST para `/api/users/login` com `email` e `password` corretos<br>**ENTÃO** o sistema deve autenticar minha conta e retornar meus dados com token JWT |
-| **CA02.2** | **DADO** que sou um usuário cadastrado<br>**QUANDO** eu tento fazer login com senha incorreta<br>**ENTÃO** o sistema deve retornar erro **401** com mensagem `"Credenciais inválidas"` |
-| **CA02.3** | **DADO** que não sou cadastrado<br>**QUANDO** eu tento fazer login com email não existente<br>**ENTÃO** o sistema deve retornar erro **401** com mensagem `"Credenciais inválidas"` |
+| **DADO** que sou um usuário cadastrado<br>**QUANDO** eu envio uma requisição POST para `/api/users/login` com `email` e `password` corretos<br>**ENTÃO** o sistema deve autenticar minha conta e retornar meus dados com token JWT |
+| **DADO** que sou um usuário cadastrado<br>**QUANDO** eu tento fazer login com senha incorreta<br>**ENTÃO** o sistema deve retornar erro **401** com mensagem `"Credenciais inválidas"` |
+| **DADO** que não sou cadastrado<br>**QUANDO** eu tento fazer login com email não existente<br>**ENTÃO** o sistema deve retornar erro **401** com mensagem `"Credenciais inválidas"` |
 
 ---
 
