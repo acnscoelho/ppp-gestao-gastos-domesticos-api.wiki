@@ -14,7 +14,7 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
   * [[Pipeline]]
   * [[Execuções Automatizadas]]
   * [[Evidências de Teste]]
-    * [Manual]]
+    * [[Manual]]
     * [[Automatizado]]
 * [[Definition of Done (DoD)]]
 * [[Swagger]]
