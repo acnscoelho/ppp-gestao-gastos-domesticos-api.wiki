@@ -6,6 +6,7 @@
 * [[Critérios de Aceite]]
 * [[Definition of Ready (DoR)]]
 * [[Plano de Testes]]
+  * [[Relatórios de Sessão]]
 * [[Casos de Teste]]
 * [[Testes Automatizados]]
   * [[Pipeline]]
