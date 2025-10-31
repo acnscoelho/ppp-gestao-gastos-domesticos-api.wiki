@@ -3,6 +3,7 @@
 | **ID** | 1.1 |
 |---------|-----|
 | **Título** | Registro de Usuário |
+| **Prioridade** | Alta |
 | **Rastreabilidade** | US01 |
 | **Pré-Condições** | - |
 
@@ -19,6 +20,7 @@
 | **ID** | 1.2 |
 |---------|-----|
 | **Título** | Registro de Usuário com email já existente |
+| **Prioridade** | Alta |
 | **Rastreabilidade** | US01 |
 | **Pré-Condições** | - |
 
@@ -35,6 +37,7 @@
 | **ID** | 1.3 |
 |---------|-----|
 | **Título** | Registro de Usuário com campos obrigatórios ausentes |
+| **Prioridade** | Alta |
 | **Rastreabilidade** | US01 |
 | **Pré-Condições** | - |
 
@@ -51,6 +54,7 @@
 | **ID** | 1.4 |
 |---------|-----|
 | **Título** | Registro de Usuário com senha menor que 6 caracteres |
+| **Prioridade** | Alta |
 | **Rastreabilidade** | US01 |
 | **Pré-Condições** | - |
 
@@ -67,6 +71,7 @@
 | **ID** | 1.5 |
 |---------|-----|
 | **Título** | Injeção de código |
+| **Prioridade** | Alta |
 | **Rastreabilidade** | US01 |
 | **Pré-Condições** | - |
 
