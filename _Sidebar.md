@@ -27,7 +27,7 @@
     * [[US14 - Atualizar Despesa Variável]]
     * [[US15 - Excluir Despesa Variável]]
   * [[Épico 4 - Gerenciamento de Receitas]]
-    * [[US06 - Cadastrar Despesa FixUS16 - Cadastrar Receitaa]]
+    * [[US16 - Cadastrar Receita]]
     * [[US17 - Visualizar Receita]]
     * [[US18 - Atualizar Receita]]
     * [[US18 - Atualizar Receita]]
