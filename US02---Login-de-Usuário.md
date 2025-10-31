@@ -1,81 +1,84 @@
-## ID: 1.2
-### Título: Login de Usuário
-**Rastreabilidade:** US02  
-**Pré-Condições:** Usuário cadastrado no sistema
-
 ---
 
-### Passos
-| **DADO** que sou um usuário cadastrado<br>**QUANDO** eu envio uma requisição POST para `/api/users/login` com `email` e `password` corretos<br>**ENTÃO** o sistema deve autenticar minha conta e retornar meus dados com token JWT |
-| **DADO** que sou um usuário cadastrado<br>**QUANDO** eu tento fazer login com senha incorreta<br>**ENTÃO** o sistema deve retornar erro **401** com mensagem `"Credenciais inválidas"` |
-| **DADO** que não sou cadastrado<br>**QUANDO** eu tento fazer login com email não existente<br>**ENTÃO** o sistema deve retornar erro **401** com mensagem `"Credenciais inválidas"` |
-
----
-
-### Pós-Condições
-Usuário autenticado com sucesso e token JWT gerado.
-
----
-
-## ID: 1.3
-### Título: Visualizar Perfil
-**Rastreabilidade:** US03  
-**Pré-Condições:** Usuário autenticado
-
----
+| **ID** | 1.1 |
+|---------|-----|
+| **Título** | Registro de Usuário |
+| **Rastreabilidade** | US01 |
+| **Pré-Condições** | - |
 
 ### Passos
 
-| Critério | Descrição |
-|-----------|------------|
-| **CA03.1** | **DADO** que sou um usuário autenticado<br>**QUANDO** eu envio uma requisição GET para `/api/users/profile` com token válido<br>**ENTÃO** o sistema deve retornar meus dados completos (sem senha) |
-| **CA03.2** | **DADO** que não estou autenticado<br>**QUANDO** eu tento acessar o perfil sem token<br>**ENTÃO** o sistema deve retornar erro **401** com mensagem `"Token não fornecido"` |
-| **CA03.3** | **DADO** que estou autenticado<br>**QUANDO** eu envio um token inválido ou expirado<br>**ENTÃO** o sistema deve retornar erro **401** com mensagem `"Token inválido"` |
+**DADO** que sou um usuário não cadastrado  
+**QUANDO** eu envio uma requisição POST para `/api/users/register` com `name`, `email` e `password` válidos  
+**ENTÃO** o sistema deve criar minha conta, retornar meus dados (sem senha) e um token JWT  
+
+**Pós-Condições:** Usuário criado com sucesso
 
 ---
 
-### Pós-Condições
-Perfil visualizado com sucesso.
-
----
-
-## ID: 1.4
-### Título: Atualizar Perfil
-**Rastreabilidade:** US04  
-**Pré-Condições:** Usuário autenticado e token válido
-
----
+| **ID** | 1.2 |
+|---------|-----|
+| **Título** | Registro de Usuário com email já existente |
+| **Rastreabilidade** | US01 |
+| **Pré-Condições** | - |
 
 ### Passos
 
-| Critério | Descrição |
-|-----------|------------|
-| **CA04.1** | **DADO** que sou um usuário autenticado<br>**QUANDO** eu envio uma requisição PUT para `/api/users/profile` com novos dados válidos<br>**ENTÃO** o sistema deve atualizar meus dados e retornar as informações atualizadas |
-| **CA04.2** | **DADO** que sou um usuário autenticado<br>**QUANDO** eu tento atualizar meu email para um já existente<br>**ENTÃO** o sistema deve retornar erro **400** com mensagem `"Email já está em uso"` |
+**DADO** que sou um usuário não cadastrado  
+**QUANDO** eu tento me registrar com um `email` já existente  
+**ENTÃO** o sistema deve retornar erro **400** com mensagem `"Email já está em uso"`
+
+**Pós-Condições:** Usuário não cadastrado
 
 ---
 
-### Pós-Condições
-Dados do perfil atualizados com sucesso.
-
----
-
-## ID: 1.5
-### Título: Excluir Conta
-**Rastreabilidade:** US05  
-**Pré-Condições:** Usuário autenticado e token válido
-
----
+| **ID** | 1.3 |
+|---------|-----|
+| **Título** | Registro de Usuário com campos obrigatórios ausentes |
+| **Rastreabilidade** | US01 |
+| **Pré-Condições** | - |
 
 ### Passos
 
-| Critério | Descrição |
-|-----------|------------|
-| **CA05.1** | **DADO** que sou um usuário autenticado<br>**QUANDO** eu envio uma requisição DELETE para `/api/users/profile`<br>**ENTÃO** o sistema deve excluir minha conta e todos os dados relacionados |
+**DADO** que sou um usuário não cadastrado  
+**QUANDO** eu tento me registrar sem preencher campos obrigatórios (`name`, `email`, `password`)  
+**ENTÃO** o sistema deve retornar erro **400** com mensagem de validação
+
+**Pós-Condições:** Usuário não cadastrado
 
 ---
 
-### Pós-Condições
-Conta do usuário removida com sucesso.
+| **ID** | 1.4 |
+|---------|-----|
+| **Título** | Registro de Usuário com senha menor que 6 caracteres |
+| **Rastreabilidade** | US01 |
+| **Pré-Condições** | - |
+
+### Passos
+
+**DADO** que sou um usuário não cadastrado  
+**QUANDO** eu tento me registrar com uma senha menor que 6 caracteres  
+**ENTÃO** o sistema deve retornar erro **400** com mensagem de validação
+
+**Pós-Condições:** Usuário não cadastrado
 
 ---
+
+| **ID** | 1.5 |
+|---------|-----|
+| **Título** | Injeção de código |
+| **Rastreabilidade** | US01 |
+| **Pré-Condições** | - |
+
+### Passos
+
+**DADO** que sou um usuário não cadastrado  
+**QUANDO** eu envio uma requisição POST para /api/users/register com name, email e password 
+**E** o campo name infomado é: “<script>alert('xss')</script>” 
+**ENTÃO** o sistema deve retornar erro 400
+**E** não executar o script
+
+**Pós-Condições:** Usuário não cadastrado
+
+---
+
