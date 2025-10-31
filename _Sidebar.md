@@ -4,8 +4,10 @@
   * [[Requisitos Não Funcionais]]
 * [[Épicos e User Stories]]
 * [[Critérios de Aceite]]
+* [[Definition of Ready (DoR)]]
 * [[Plano de Testes]]
 * [[Casos de Teste]]
+* [[Definition of Done (DoD)]]
 * [[Swagger]]
 * [[Dashboard]]
 * [Histórico de Bugs](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/issues)
