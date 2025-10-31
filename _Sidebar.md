@@ -30,13 +30,12 @@
     * [[US16 - Cadastrar Receita]]
     * [[US17 - Visualizar Receita]]
     * [[US18 - Atualizar Receita]]
-    * [[US18 - Atualizar Receita]]
+    * [[US19 - Excluir Receita]]
     * [[US20 - Resumo de Receita]]
   * [[Épico 5 - Processamento de Pagamentos]]
     * [[US21 e US22 - Registrar Pagamento]]
     * [[US23 - Dedução Automática da Receita]]
     * [[US24 - Atualização de Status da Despesa]]
-    * [[US09 - Atualizar Despesa Fixa]]
     * [[US25 - Validação de Receita Suficiente]]
   * [[Épico 6 - Consulta de Pagamentos]]
     * [[US26 - Listar Todos os Pagamentos]]
@@ -60,4 +59,3 @@
 * [[Dashboard]]
 * [Histórico de Bugs](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/issues)
 * [[Métricas de Qualidade]]
-
