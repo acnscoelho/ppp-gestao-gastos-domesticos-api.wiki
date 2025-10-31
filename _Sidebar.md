@@ -17,3 +17,4 @@
 * [[Swagger]]
 * [[Dashboard]]
 * [Histórico de Bugs](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/issues)
+* [[Métricas de Qualidade]]
