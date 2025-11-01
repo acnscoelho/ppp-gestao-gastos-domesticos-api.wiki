@@ -8,7 +8,7 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
 * [[Épicos e User Stories]]
 * [[Critérios de Aceite]]
 * [[Definition of Ready (DoR)]]
-* [[Plano de Testes]]
+* [[Plano e Estratégia de Testes Adaptada]]
   * [[Relatórios de Sessão]]
 * [[Casos de Teste]]
   * [[Épico 1 - Gerenciamento de Usuários]]
