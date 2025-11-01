@@ -1,17 +1,17 @@
-* [[US06 - Cadastrar Despesa Fixa]]
-* [[US07 - Listar Despesas Fixas]]
-* [[US08 - Visualizar Despesa Fixa]]
-* [[US09 - Atualizar Despesa Fixa]]
-* [[US10 - Excluir Despesa Fixa]]
+* [[US11 - Cadastrar Despesa Variável]]
+* [[US12 - Listar Despesas Variáveis]]
+* [[US13 - Visualizar Despesa Variável]]
+* [[US14 - Atualizar Despesa Variável]]
+* [[US15 - Excluir Despesa Variável]]
 ---
 ## Resumo de Execução:
 
 | **US** | **Casos de Teste** | **Executados** | **Sucesso** | **Falhas** | **Status** |
 |---------|--------------------|----------------|--------------|-------------|-------------|
-| US06 - Cadastrar Despesa Fixa | 3 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US07 - Listar Despesas Fixas | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US08 - Visualizar Despesa Fixa | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US09 - Atualizar Despesa Fixa | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US10 - Excluir Despesa Fixa | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US11 - Cadastrar Despesa Variável | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US12 - Listar Despesas Variáveis | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US13 - Visualizar Despesa Variável | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US14 - Atualizar Despesa Variável | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US15 - Excluir Despesa Variável | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 
 ---
