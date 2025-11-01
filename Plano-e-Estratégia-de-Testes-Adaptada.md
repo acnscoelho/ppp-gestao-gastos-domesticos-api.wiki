@@ -1,4 +1,3 @@
-# Plano e Estratégia de Testes Adaptada  
 _Baseado na ISO-29119-3_
 
 ---
