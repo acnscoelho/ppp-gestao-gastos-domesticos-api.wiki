@@ -87,7 +87,7 @@
 
 ---
 
-## Evidências de Execução — US01 Registro de Usuário
+## Evidências de Execução: US01-Registro de Usuário
 
 | **ID do Caso** | **Data** | **Versão / Sprint** | **Ambiente** | **Resultado** | **Evidência** |
 |----------------|-----------|---------------------|---------------|----------------|----------------|
