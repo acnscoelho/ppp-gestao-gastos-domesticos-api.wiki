@@ -2,7 +2,7 @@ _Baseado na ISO-29119-3_
 
 ---
 
-## 1. Épico e Estimativa Geral de Esforço em Testes
+## 1. Épicos e Estimativa Geral de Esforço em Testes
 
 | Épico | Esforço |
 |-------|----------|
