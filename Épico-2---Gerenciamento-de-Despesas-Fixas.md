@@ -4,7 +4,7 @@
 * [[US09 - Atualizar Despesa Fixa]]
 * [[US10 - Excluir Despesa Fixa]]
 ---
-## Resumo de Execução — Épico 1: Gerenciamento de Usuários
+## Resumo de Execução:
 
 | **US** | **Casos de Teste** | **Executados** | **Sucesso** | **Falhas** | **Status** |
 |---------|--------------------|----------------|--------------|-------------|-------------|
