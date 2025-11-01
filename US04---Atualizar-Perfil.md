@@ -33,3 +33,11 @@
 **Pós-Condições:** Dados do usuário não atualizados
 
 ---
+## Evidências de Execução: US04-Atualizar Perfil
+
+| **ID do Caso** | **Data** | **Versão / Sprint** | **Ambiente** | **Resultado** | **Evidência** |
+|----------------|-----------|---------------------|---------------|----------------|----------------|
+| 4.1 | 31/10/2025 | Sprint 5 | Swagger| ❌ Falha | ![Erro email duplicado](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/injecao_de_codigo.jpg?raw=true) |
+| 4.2 | 31/10/2025 | Sprint 5 | Swagger| ❌ Falha | ![Erro email duplicado](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/injecao_de_codigo.jpg?raw=true) |
+
+---
