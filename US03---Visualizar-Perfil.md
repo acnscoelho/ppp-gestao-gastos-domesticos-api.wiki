@@ -56,5 +56,5 @@
 |----------------|-----------|---------------------|---------------|----------------|----------------|
 | 3.1 | 31/10/2025 | Sprint 5 | Swagger| ✅ Sucesso | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US03_Visualizar_Perfil/us03_dados_usuario_exibidos.jpg?raw=true) |
 | 3.2 | 31/10/2025 | Sprint 5 | Swagger| ❌ Falha | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US03_Visualizar_Perfil/us03_token_nao_fornecido.jpg?raw=true) |
-| 3.3 | 31/10/2025 | Sprint 5 | Swagger| ❌ Falha | ![Erro email duplicado](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US03_Visualizar_Perfil/us03_token_invalido.jpg?raw=true) |
+| 3.3 | 31/10/2025 | Sprint 5 | Swagger| ❌ Falha | ![Erro](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US03_Visualizar_Perfil/us03_token_invalido.jpg?raw=true) |
 ---
