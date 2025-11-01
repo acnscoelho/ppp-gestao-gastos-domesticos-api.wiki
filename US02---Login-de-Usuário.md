@@ -50,3 +50,12 @@
 **Pós-Condições:** Usuário não autenticado
 
 ---
+
+## Evidências de Execução: US02-Login de Usuário
+
+| **ID do Caso** | **Data** | **Versão / Sprint** | **Ambiente** | **Resultado** | **Evidência** |
+|----------------|-----------|---------------------|---------------|----------------|----------------|
+| 2.1 | 31/10/2025 | Sprint 5 | Swagger| ✅ Sucesso | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/us01_registro_de_usu%C3%A1rio_sucesso.jpg?raw=true) |
+| 2.2 | 31/10/2025 | Sprint 5 | Swagger| ✅ Sucesso | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/us01_registro_de_usuario_email_ja_cadastrado.jpg?raw=true) |
+| 2.3 | 31/10/2025 | Sprint 5 | Swagger| ✅ Sucesso | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos
+---
