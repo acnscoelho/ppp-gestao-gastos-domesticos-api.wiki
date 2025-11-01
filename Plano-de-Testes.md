@@ -145,22 +145,27 @@ _Baseado na ISO-29119-3_
 
 ## 4. Missões de Teste Exploratório
 
+Test Charter 1
 - **Explore** a API de Despesas  
   **Com** a heurística **VADER - Verbs**  
   **Descobrir** se métodos HTTP não permitidos retornam erros apropriados.
 
+Test Charter 2
 - **Explore** endpoints protegidos da API  
   **Com** a heurística **VADER - Authorization/Authentication**  
   **Descobrir** se tokens inválidos ou ausentes são tratados corretamente.
 
+Test Charter 3
 - **Explore** a API de cadastro de usuários  
   **Com** a heurística **VADER - Data**  
   **Descobrir** como a API lida com diferentes tipos e formatos de dados.
 
+Test Charter 4
 - **Explore** cenários de falha na API  
   **Com** a heurística **VADER - Erros**  
   **Descobrir** se tokens inválidos ou ausentes são tratados corretamente.
 
+Test Charter 5
 - **Explore** a performance da API  
   **Com** a heurística **VADER - Responsiveness**  
   **Descobrir** se os tempos de resposta estão dentro do esperado.
