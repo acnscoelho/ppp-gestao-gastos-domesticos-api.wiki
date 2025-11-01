@@ -1,17 +1,17 @@
-* [[US06 - Cadastrar Despesa Fixa]]
-* [[US07 - Listar Despesas Fixas]]
-* [[US08 - Visualizar Despesa Fixa]]
-* [[US09 - Atualizar Despesa Fixa]]
-* [[US10 - Excluir Despesa Fixa]]
+* [[US16 - Cadastrar Receita]]
+* [[US17 - Visualizar Receita]]
+* [[US18 - Atualizar Receita]]
+* [[US19 - Excluir Receita]]
+* [[US20 - Resumo de Receita]]
 ---
 ## Resumo de Execução:
 
 | **US** | **Casos de Teste** | **Executados** | **Sucesso** | **Falhas** | **Status** |
 |---------|--------------------|----------------|--------------|-------------|-------------|
-| US06 - Cadastrar Despesa Fixa | 3 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US07 - Listar Despesas Fixas | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US08 - Visualizar Despesa Fixa | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US09 - Atualizar Despesa Fixa | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US10 - Excluir Despesa Fixa | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US16 - Cadastrar Receita | 3 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US17 - Visualizar Receita | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US18 - Atualizar Receita | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US19 - Excluir Receita | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US20 - Resumo de Receita | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 
 ---
