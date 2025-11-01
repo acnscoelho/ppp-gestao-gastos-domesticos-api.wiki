@@ -14,7 +14,14 @@
 **ENTÃO** o sistema deve criar minha conta, retornar meus dados (sem senha) e um token JWT  
 
 **Pós-Condições:** Usuário criado com sucesso
+---
 
+## Evidências de Execução
+
+| **Data** | **Versão / Sprint** | **Ambiente** | **Resultado** | **Evidência** |
+|-----------|---------------------|---------------|----------------|----------------|
+| 31/10/2025 | Sprint 01 | Swagger | ✅ Sucesso | ![Descrição do print](link_ou_upload_da_imagem) |
+| 31/10/2025 | Sprint 01 | Swagger | ❌ Falha | ![Descrição do erro](link_ou_upload_da_imagem) |
 ---
 
 | **ID** | 1.2 |
@@ -86,43 +93,3 @@
 **Pós-Condições:** Usuário não cadastrado
 
 ---
-
----
-
-## 🧾 Evidências de Execução
-
-| **Data** | **Versão / Sprint** | **Ambiente** | **Resultado** | **Evidência** |
-|-----------|---------------------|---------------|----------------|----------------|
-| dd/mm/aaaa | Sprint X | Homologação | ✅ Sucesso | ![Descrição do print](link_ou_upload_da_imagem) |
-| dd/mm/aaaa | Sprint X | Homologação | ❌ Falha | ![Descrição do erro](link_ou_upload_da_imagem) |
-
-### 🔍 Observações
-- **Resumo da execução:** (ex: Teste executado com sucesso, usuário criado corretamente)
-- **Status HTTP esperado:** (ex: 201 Created)
-- **Status HTTP retornado:** (ex: 201 Created)
-- **Logs relevantes:**  
-  ```
-  Exemplo de resposta da API ou mensagem de erro
-  ```
-- **Responsável pela execução:** Nome do QA  
-- **Data da execução:** dd/mm/aaaa  
-
----
-
-## 📎 Evidências complementares (opcional)
-
-- **Prints de tela:**  
-  - ![Print 1](link_ou_upload_da_imagem)  
-  - ![Print 2](link_ou_upload_da_imagem)
-
-- **Vídeo curto da execução (opcional):**  
-  [Link para o vídeo de evidência](link_ou_upload_do_video)
-
----
-
-### ✅ Status Final
-**Conclusão:** (Aprovado / Reprovado / Em análise)  
-**Observação final:** (ex: Teste reexecutado após correção e validado com sucesso)
-
----
-
