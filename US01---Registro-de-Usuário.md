@@ -95,6 +95,6 @@
 | 1.2 | 31/10/2025 | Sprint 5 | Swagger| ✅ Sucesso | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/us01_registro_de_usuario_email_ja_cadastrado.jpg?raw=true) |
 | 1.3 | 31/10/2025 | Sprint 5 | Swagger| ✅ Sucesso | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/us01_registro_de_usuario_com_campos_obrigatorios_ausentes.jpg?raw=true) |
 | 1.4 | 31/10/2025 | Sprint 5 | Swagger| ✅ Sucesso | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/us01_registro_de_usuario_com_senha_menor_que_6_caracteres.jpg?raw=true) |
-| 1.5 | 31/10/2025 | Sprint 5 | Swagger| ❌ Falha | ![Erro email duplicado](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/injecao_de_codigo.jpg?raw=true) |
+| 1.5 | 31/10/2025 | Sprint 5 | Swagger| ❌ Falha | ![Erro](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US01_Registro_de_Usuario/injecao_de_codigo.jpg?raw=true) |
 
 ---
