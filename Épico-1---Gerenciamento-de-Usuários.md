@@ -1,3 +1,5 @@
+> 🛈 Este épico foi documentado para fins de portfólio e demonstração de estrutura de testes. A execução prática e evidências foram aplicadas apenas no Épico 1 (Gerenciamento de Usuários).
+---
 * [[US01 - Registro de Usuário]]
 * [[US02 - Login de Usuário]]
 * [[US03 - Visualizar Perfil]]
