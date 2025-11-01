@@ -14,6 +14,7 @@
 **ENTÃO** o sistema deve criar minha conta, retornar meus dados (sem senha) e um token JWT  
 
 **Pós-Condições:** Usuário criado com sucesso
+ 
 ---
 
 | **ID** | 1.2 |
@@ -30,6 +31,7 @@
 **ENTÃO** o sistema deve retornar erro **400** com mensagem `"Email já está em uso"`
 
 **Pós-Condições:** Usuário não cadastrado
+
 ---
 
 | **ID** | 1.3 |
@@ -46,6 +48,7 @@
 **ENTÃO** o sistema deve retornar erro **400** com mensagem de validação
 
 **Pós-Condições:** Usuário não cadastrado
+
 ---
 
 | **ID** | 1.4 |
@@ -62,6 +65,7 @@
 **ENTÃO** o sistema deve retornar erro **400** com mensagem de validação
 
 **Pós-Condições:** Usuário não cadastrado
+
 ---
 
 | **ID** | 1.5 |
@@ -80,6 +84,7 @@
 **E** não executar o script  
 
 **Pós-Condições:** Usuário não cadastrado
+
 ---
 
 ## Evidências de Execução — US01 Registro de Usuário
