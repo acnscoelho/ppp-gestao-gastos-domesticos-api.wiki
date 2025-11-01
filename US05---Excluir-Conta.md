@@ -16,3 +16,9 @@
 **Pós-Condições:** Conta e dados do usuário removidos
 
 ---
+## Evidências de Execução: US04-Atualizar Perfil
+
+| **ID do Caso** | **Data** | **Versão / Sprint** | **Ambiente** | **Resultado** | **Evidência** |
+|----------------|-----------|---------------------|---------------|----------------|----------------|
+| 5.1 | 31/10/2025 | Sprint 5 | Swagger| ✅ Sucesso | ![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/US05_Excluir_Conta/us05_usuario_excluido.jpg?raw=true) |
+---
