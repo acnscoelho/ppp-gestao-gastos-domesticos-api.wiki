@@ -10,7 +10,7 @@
 | US01 - Registro de Usuário | 5 | 5 | 4 | 1 | 🔴 Com falhas |
 | US02 - Login de Usuário | 3 | 3 | 3 | 0 | ✅ Concluído |
 | US03 - Visualizar Perfil | 3 | 3 | 1 | 2 | 🔴 Com falhas |
-| US04 - Atualizar Perfil | 5 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US04 - Atualizar Perfil | 2 | 0 | 0 | 2 | 🔴 Com falhas |
 | US05 - Excluir Conta | 5 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 
 ---
