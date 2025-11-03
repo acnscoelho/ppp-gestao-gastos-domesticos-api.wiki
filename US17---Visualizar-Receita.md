@@ -28,7 +28,7 @@
 
 **DADO** que sou um usuário autenticado sem receita cadastrada  
 **QUANDO** eu tento visualizar minha receita  
-**ENTÃO** o sistema deve retornar erro **404** com mensagem `"Receita não encontrada"`
+**ENTÃO** o sistema deve retornar erro **404** com mensagem `"Receita não encontrada para este usuário"`
 
 **Pós-Condições:** Nenhuma receita exibida
 
