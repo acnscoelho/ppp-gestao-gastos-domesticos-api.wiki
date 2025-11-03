@@ -5,3 +5,22 @@
 * [[Épico 5: Processamento de Pagamentos]]
 * [[Épico 6: Consulta de Pagamentos]]
 * [[Épico 7: Dashboard e Relatórios]]
+---
+## Cobertura de automação:
+| **US** | **Casos de Teste** | **Deve Automatizar** | **Já Automatizou** | 
+|---------|--------------------|----------------|--------------|
+| US01 | Cadastrar usuário no sistema | SIM | NÃO |
+| US02 | Fazer login no sistema | SIM | NÃO |
+| US05 | Excluir conta do usuário | SIM | NÃO |
+| US06 | Cadastrar despesa fixa | SIM | NÃO |
+| US07 | Listar todas as despesas fixas | SIM | NÃO |
+| US11 | Cadastrar despesa variável | SIM | NÃO |
+| US12 | Listar todas as despesas variáveis | SIM | NÃO |
+| US16 | Cadastrar receita | SIM | NÃO |
+| US17 | Visualizar receita | SIM | NÃO |
+| US21 e US22 | Registrar Pagamento | SIM | NÃO |
+| US26 | Listar histórico de pagamentos | SIM | NÃO |
+---
+| **Escopo de Automação** | **Já automatizados** | **Métrica** |
+|---------|--------------------|----------------|
+| 11 | 0 | 0% |
