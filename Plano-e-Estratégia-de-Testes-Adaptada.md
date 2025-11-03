@@ -145,7 +145,7 @@ _Baseado na ISO-29119-3_
 ## 4. Missões de Teste Exploratório
 
 Test Charter 1
-- **Explore** a API de Despesas  
+- **Explore** a API de Despesas fixas  
   **Com** a heurística **VADER - Verbs**  
   **Descobrir** se métodos HTTP não permitidos retornam erros apropriados.
 
