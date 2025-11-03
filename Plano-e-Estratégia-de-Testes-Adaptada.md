@@ -204,4 +204,4 @@ Test Charter 5
 
 | ID | Defeito | Camada |
 |----|----------|---------|
-|  |  |  |
+| Improvement 001 | Atualizar as rotas dos endpoints e criar rotas que não foram desenvolvidas  | API/Swagger |
