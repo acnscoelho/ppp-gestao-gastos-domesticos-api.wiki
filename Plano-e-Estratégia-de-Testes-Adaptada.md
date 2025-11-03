@@ -120,7 +120,7 @@ _Baseado na ISO-29119-3_
 | US13 | Visualizar detalhes de uma despesa variável | Detalhes completos da despesa variável exibidos corretamente | API |
 | US14 | Atualizar uma despesa variável | Informações da despesa variável atualizadas com sucesso | API |
 | US15 | Excluir despesa variável | Despesa variável removida com sucesso | API |
-| US16 | Cadastrar receita mensal | Receita mensal registrada com sucesso | API |
+| US16 | Cadastrar receita | Receita registrada com sucesso | API |
 | US17 | Visualizar receita | Informações de receita exibidas corretamente | API |
 | US18 | Atualizar receita | Receita atualizada com sucesso | API |
 | US19 | Excluir receita | Receita removida com sucesso | API |
@@ -188,8 +188,17 @@ Test Charter 5
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|-----------|--------------------|---------|
-|  |  |  |  |
-
+| US01 |Cadastrar usuário no sistema  | Usuário cadastrado com sucesso | API |
+| US02 |Fazer login no sistema  | Login realizado com sucesso | API |
+| US05 |Excluir conta do usuário  | Conta excluída permanentemente do sistema | API |
+| US06 |Cadastrar despesa fixa  | Despesa fixa registrada com sucesso | API |
+| US07 |Listar todas as despesas fixas  | Todas as despesas fixas cadastradas exibidas corretamente | API |
+| US11 |Cadastrar despesa variável  | Despesa variável registrada com sucesso | API |
+| US12 |Listar todas as despesas variáveis  | Todas as despesas variáveis cadastradas exibidas corretamente | API |
+| US16 |Cadastrar receita  | Receita registrada com sucesso | API |
+| US17 |Visualizar receita  | Informações de receita exibidas corretamente | API |
+| US21 e US22 |Registrar Pagamento  | Pagamento de despesas registradas com sucesso | API |
+| US26 |Listar histórico de pagamentos  | Histórico completo de pagamentos exibido corretamente | API |
 ---
 
 ## 7. Mapeamento dos Dados de Teste
