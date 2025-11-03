@@ -5,7 +5,7 @@
 | **Título** | Listar Despesas Variáveis |
 | **Prioridade** | Alta |
 | **Rastreabilidade** | US12 |
-| **Pré-Condições** | Existirem despesas variáveis cadastradas |
+| **Pré-Condições** | Existir despesas variáveis cadastradas |
 
 ### Passos
 
