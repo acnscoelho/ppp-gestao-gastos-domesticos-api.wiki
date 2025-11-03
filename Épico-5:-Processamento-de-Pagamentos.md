@@ -7,8 +7,8 @@
 
 | **US** | **Casos de Teste** | **Executados** | **Sucesso** | **Falhas** | **Status** |
 |---------|--------------------|----------------|--------------|-------------|-------------|
-| US21 e US22 - Registrar Pagamento | 3 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US23 - Dedução Automática da Receita | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US24 - Atualização de Status da Despesa | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US25 - Validação de Receita Suficiente | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US21 e US22 - Registrar Pagamento | 3 | 3 | 3 | 0 | ✅ Concluído |
+| US23 - Dedução Automática da Receita | 1 | 1 | 1 | 0 | ✅ Concluído |
+| US24 - Atualização de Status da Despesa | 2 | 2 | 2 | 0 | ✅ Concluído |
+| US25 - Validação de Receita Suficiente | 1 | 1 | 1 | 0 | ✅ Concluído |
 ---
