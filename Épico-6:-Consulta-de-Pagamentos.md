@@ -11,7 +11,7 @@
 | US26 - Listar Todos os Pagamentos | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 | US27 - Visualizar Meus Pagamentos | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 | US28 - Pagamentos de Despesa Específica | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US29 - Resumo de Pagamentos | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US29 - Resumo de Pagamentos | 1 | 1 | 0 | 1 | 🔴 Com falhas |
 | US30 - Excluir Pagamento | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 
 ---
