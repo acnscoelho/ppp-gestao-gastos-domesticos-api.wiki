@@ -8,8 +8,8 @@
 
 | **US** | **Casos de Teste** | **Executados** | **Sucesso** | **Falhas** | **Status** |
 |---------|--------------------|----------------|--------------|-------------|-------------|
-| US11 - Cadastrar Despesa Variável | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US12 - Listar Despesas Variáveis | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US11 - Cadastrar Despesa Variável | 2 | 2 | 2 | 0 | ✅ Concluído |
+| US12 - Listar Despesas Variáveis | 1 | 1 | 1 | 0 | ✅ Concluído |
 | US13 - Visualizar Despesa Variável | 2 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 | US14 - Atualizar Despesa Variável | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 | US15 - Excluir Despesa Variável | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
