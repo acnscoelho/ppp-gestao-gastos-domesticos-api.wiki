@@ -7,8 +7,8 @@
 
 | **US** | **Casos de Teste** | **Executados** | **Sucesso** | **Falhas** | **Status** |
 |---------|--------------------|----------------|--------------|-------------|-------------|
-| US31 - Dashboard Visual | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
-| US32 - Resumo Financeiro | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
+| US31 - Dashboard Visual | 1 | 1 | 1 | 0 | ✅ Concluído |
+| US32 - Resumo Financeiro | 1 | 1 | 0 | 1 | 🔴 Com falhas |
 | US33 - Despesas por Tipo | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 | US34 - Dados do Dashboard via API | 1 | 0 | 0 | 0 | ⏸️ Aguardando teste |
 ---
