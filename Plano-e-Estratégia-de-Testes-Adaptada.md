@@ -161,7 +161,7 @@ Test Charter 3
 
 Test Charter 4
 - **Explore** cenários de falha na API  
-  **Com** a heurística **VADER - Erros**  
+  **Com** a heurística **VADER - Errors**  
   **Descobrir** se tokens inválidos ou ausentes são tratados corretamente.
 
 Test Charter 5
