@@ -1,4 +1,3 @@
-# Relatório de Sessão – VADER: Verbs
 
 **Data e Hora do Início:** 03 de novembro de 2025  
 **Nome do Testador:** Ana Cláudia Coelho  
