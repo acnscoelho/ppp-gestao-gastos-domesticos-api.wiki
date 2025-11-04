@@ -16,7 +16,7 @@ Para descobrir se métodos HTTP não permitidos retornam erros apropriados.
 
 ### 🧩 Notas
 - (I) Importei o json do Swagger no Postman para realizar os testes  
-- (I) Não funcionou nos verbos: PUT, DELETE e PATCH, mas o retorno foi **404 (Not Found)** em vez de **405 (Method Not Allowed)**  
+- (I) Não funcionou nos verbos: PUT, DELETE e PATCH, e o retorno foi **404 (Not Found)** em vez de **405 (Method Not Allowed)**  
 
 > (*) Podem ser (I)nformações ou (R)iscos.
 
