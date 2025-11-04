@@ -10,7 +10,7 @@
      * [[VADER-Verbs]]
      * [[VADER-Authorization/Authentication]]
      * [[VADER-Data]]
-     * [[VADER-Erros]]
+     * [[VADER-Errors]]
      * [[VADER-Responsiveness]]
      * [[Casos de Teste]]
   * [[Épico 1: Gerenciamento de Usuários]]
