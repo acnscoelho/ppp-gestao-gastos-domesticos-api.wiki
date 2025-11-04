@@ -1,1 +1,5 @@
-# Em desenvolvimento
+* [[VADER-Verbs]]
+* [[VADER-Authorization/Authentication]]
+* [[VADER-Data]]
+* [[VADER-Erros]]
+* [[VADER-Responsiveness]]
