@@ -12,10 +12,10 @@
 | US01 | Cadastrar usuário no sistema | SIM | SIM |
 | US02 | Fazer login no sistema | SIM | SIM |
 | US05 | Excluir conta do usuário | SIM | SIM |
-| US06 | Cadastrar despesa fixa | SIM | NÃO |
-| US07 | Listar todas as despesas fixas | SIM | NÃO |
-| US11 | Cadastrar despesa variável | SIM | NÃO |
-| US12 | Listar todas as despesas variáveis | SIM | NÃO |
+| US06 | Cadastrar despesa fixa | SIM | SIM |
+| US07 | Listar todas as despesas fixas | SIM | SIM |
+| US11 | Cadastrar despesa variável | SIM | SIM |
+| US12 | Listar todas as despesas variáveis | SIM | SIM |
 | US16 | Cadastrar receita | SIM | NÃO |
 | US17 | Visualizar receita | SIM | NÃO |
 | US21 e US22 | Registrar Pagamento | SIM | NÃO |
@@ -23,4 +23,4 @@
 ---
 | **Escopo de Automação** | **Já automatizados** | **Métrica** |
 |---------|--------------------|----------------|
-| 11 | 3 | 0,33% |
+| 11 | 7 | 0,63% |
