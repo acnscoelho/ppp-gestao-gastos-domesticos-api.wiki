@@ -1,0 +1,1 @@
+![Print sucesso](https://raw.githubusercontent.com/acnscoelho/ppp-gestao-gastos-domesticos-api/refs/heads/main/docs/evidencias/Testes_Automatizados/Users_register_login_profile/teste_automatizado_users.jpg?raw=true)
