@@ -9,9 +9,9 @@
 ## Cobertura de automação:
 | **US** | **Casos de Teste** | **Deve Automatizar** | **Já Automatizou** | 
 |---------|--------------------|----------------|--------------|
-| US01 | Cadastrar usuário no sistema | SIM | NÃO |
-| US02 | Fazer login no sistema | SIM | NÃO |
-| US05 | Excluir conta do usuário | SIM | NÃO |
+| US01 | Cadastrar usuário no sistema | SIM | SIM |
+| US02 | Fazer login no sistema | SIM | SIM |
+| US05 | Excluir conta do usuário | SIM | SIM |
 | US06 | Cadastrar despesa fixa | SIM | NÃO |
 | US07 | Listar todas as despesas fixas | SIM | NÃO |
 | US11 | Cadastrar despesa variável | SIM | NÃO |
@@ -23,4 +23,4 @@
 ---
 | **Escopo de Automação** | **Já automatizados** | **Métrica** |
 |---------|--------------------|----------------|
-| 11 | 0 | 0% |
+| 11 | 3 | 0,33% |
