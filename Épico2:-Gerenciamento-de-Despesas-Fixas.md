@@ -1,1 +1,1 @@
-[Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/Testes_Automatizados/Expenses_fixed/expenses_fixed.jpg?raw=true)
+![Print sucesso](https://github.com/acnscoelho/ppp-gestao-gastos-domesticos-api/blob/main/docs/evidencias/Testes_Automatizados/Expenses_fixed/expenses_fixed.jpg?raw=true)
