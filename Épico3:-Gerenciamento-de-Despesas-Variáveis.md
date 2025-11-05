@@ -1,0 +1,1 @@
+![Print sucesso](https://raw.githubusercontent.com/acnscoelho/ppp-gestao-gastos-domesticos-api/refs/heads/main/docs/evidencias/Testes_Automatizados/Expensives_variable/expenses_variable.jpg?raw=true)
