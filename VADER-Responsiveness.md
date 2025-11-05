@@ -28,4 +28,4 @@ Para descobrir se os tempos de resposta estão dentro do esperado.
 ---
 
 ### ❓ Perguntas
-- Essa API está preparada para ter acesso de mais 10 usuários por minuto?
+- Essa API está preparada para ter acesso de mais de 10 usuários por minuto?
