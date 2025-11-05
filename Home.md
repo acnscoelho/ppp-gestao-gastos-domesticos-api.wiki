@@ -15,7 +15,7 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
      * [[VADER-Data]]
      * [[VADER-Errors]]
      * [[VADER-Responsiveness]]
-     * [[Casos de Teste]]
+* [[Casos de Teste]]
   * [[Épico 1: Gerenciamento de Usuários]]
     * [[US01 - Registro de Usuário]]
     * [[US02 - Login de Usuário]]
