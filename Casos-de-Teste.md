@@ -16,11 +16,11 @@
 | US07 | Listar todas as despesas fixas | SIM | SIM |
 | US11 | Cadastrar despesa variável | SIM | SIM |
 | US12 | Listar todas as despesas variáveis | SIM | SIM |
-| US16 | Cadastrar receita | SIM | NÃO |
-| US17 | Visualizar receita | SIM | NÃO |
+| US16 | Cadastrar receita | SIM | SIM |
+| US17 | Visualizar receita | SIM | SIM |
 | US21 e US22 | Registrar Pagamento | SIM | NÃO |
 | US26 | Listar histórico de pagamentos | SIM | NÃO |
 ---
 | **Escopo de Automação** | **Já automatizados** | **Métrica** |
 |---------|--------------------|----------------|
-| 11 | 7 | 0,63% |
+| 11 | 9 | 0,81% |
