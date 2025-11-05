@@ -3,7 +3,7 @@
 | **ID** | 7.1 |
 |---------|-----|
 | **Título** | Listar Despesas Fixas |
-| **Prioridade** | Alta |
+| **Prioridade** | Média |
 | **Rastreabilidade** | US07 |
 | **Pré-Condições** | Existirem despesas fixas cadastradas |
 
@@ -20,7 +20,7 @@
 | **ID** | 7.2 |
 |---------|-----|
 | **Título** | Listar Despesas Fixas quando não existem registros |
-| **Prioridade** | Alta |
+| **Prioridade** | Média |
 | **Rastreabilidade** | US07 |
 | **Pré-Condições** | Não existirem despesas fixas cadastradas |
 
