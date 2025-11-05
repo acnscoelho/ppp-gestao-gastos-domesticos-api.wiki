@@ -16,7 +16,7 @@
 **Pós-Condições:** Conta e dados do usuário removidos
 
 ---
-## Evidências de Execução: US04-Atualizar Perfil
+## Evidências de Execução: US05-Excluir Conta
 
 | **ID do Caso** | **Data** | **Versão / Sprint** | **Ambiente** | **Resultado** | **Evidência** |
 |----------------|-----------|---------------------|---------------|----------------|----------------|
