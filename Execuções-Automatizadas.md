@@ -2,3 +2,5 @@
 * [[Épico2: Gerenciamento de Despesas Fixas]]
 * [[Épico3: Gerenciamento de Despesas Variáveis]]
 * [[Épico4: Gerenciamento de Receitas]]
+* [[Épico5: Processamento de Pagamentos]]
+* [[Épico6: Consultas de Pagamentos]]
