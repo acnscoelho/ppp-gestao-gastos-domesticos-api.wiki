@@ -18,9 +18,9 @@
 | US12 | Listar todas as despesas variáveis | SIM | SIM |
 | US16 | Cadastrar receita | SIM | SIM |
 | US17 | Visualizar receita | SIM | SIM |
-| US21 e US22 | Registrar Pagamento | SIM | NÃO |
+| US21 e US22 | Registrar Pagamento | SIM | SIM |
 | US26 | Listar histórico de pagamentos | SIM | NÃO |
 ---
 | **Escopo de Automação** | **Já automatizados** | **Métrica** |
 |---------|--------------------|----------------|
-| 11 | 9 | 81% |
+| 11 | 9 | 90% |
