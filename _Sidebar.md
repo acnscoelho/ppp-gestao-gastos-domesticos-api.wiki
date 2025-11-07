@@ -62,6 +62,7 @@
      * [[Épico4: Gerenciamento de Receitas]]
      * [[Épico5: Processamento de Pagamentos]]
      * [[Épico6: Consultas de Pagamentos]]
+  * [[Testes de Performance]]
 * [[Definition of Done (DoD)]]
 * [[Swagger]]
 * [[Dashboard]]
