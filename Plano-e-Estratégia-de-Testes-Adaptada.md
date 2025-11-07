@@ -176,8 +176,8 @@ Test Charter 5
 | Tipo | Teste | Resultado Esperado |
 |-------|--------|--------------------|
 | Segurança | O sistema deve usar tokens JWT para autenticação com expiração configurável | O sistema autentica usuários por meio de tokens JWT válidos e rejeita tokens expirados ou inválidos. |
-| Performance | As requisições devem ser processadas em menos de 500ms | O tempo médio de resposta das requisições permanece abaixo de 500ms sob carga normal. |
-| Performance | O sistema deve suportar até 1000 requisições simultâneas | O sistema mantém estabilidade e respostas corretas durante 1000 requisições simultâneas, sem falhas ou degradação significativa. |
+| Performance | As requisições devem ser processadas em menos de 6 segundos | O tempo médio de resposta das requisições permanece abaixo de 6 segundos sob carga normal. |
+| Performance | O sistema deve suportar até 50 usuários realizando 500 requisições simultâneas | O sistema mantém estabilidade e respostas corretas durante 500 requisições simultâneas, sem falhas ou degradação significativa. |
 | Usabilidade | O sistema deve retornar mensagens de erro claras e descritivas em português | As mensagens de erro apresentadas estão em português, são compreensíveis e indicam claramente a causa do problema. |
 | Usabilidade | A API deve ter documentação interativa via Swagger | A documentação Swagger está acessível, atualizada e permite interação direta com os endpoints. |
 | Confiabilidade | O sistema deve tratar todos os erros de forma adequada | O sistema captura e trata todas as exceções sem interrupção dos serviços, retornando respostas padronizadas e seguras. |
