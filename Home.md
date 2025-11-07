@@ -60,7 +60,7 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
   * [[Pipeline]]
     * [[Summary]]
     * [[Testes API]]
-    * [[Testes de Performance]]
+    * [[Testes Performance]]
   * [[Execuções Automatizadas]]
     * [[Épico1: Gerenciamento de Usuários]]
     * [[Épico2: Gerenciamento de Despesas Fixas]]
