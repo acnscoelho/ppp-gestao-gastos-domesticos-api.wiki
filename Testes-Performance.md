@@ -1,0 +1,1 @@
+![Print sucesso](https://raw.githubusercontent.com/acnscoelho/ppp-gestao-gastos-domesticos-api/refs/heads/main/docs/evidencias/Pipeline/03_pipeline_testes_performance.jpg?raw=true)
