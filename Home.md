@@ -63,6 +63,7 @@ Bem-vindo! Aqui você encontra a documentação completa de **Requisitos**, **Pl
     * [[Épico2: Gerenciamento de Despesas Fixas]]
     * [[Épico3: Gerenciamento de Despesas Variáveis]]
     * [[Épico4: Gerenciamento de Receitas]]
+  * [[Testes de Performance]]
 * [[Definition of Done (DoD)]]
 * [[Swagger]]
 * [[Dashboard]]
