@@ -2,4 +2,4 @@
 * [[Thread Group Config]]
 * [[Summary Report]]
 * [[View Results Tree]]
-* [[New Relic x JMeter]]
+* [[Newrelic x JMeter]]
