@@ -57,7 +57,7 @@
   * [[Pipeline]]
     * [[Summary]]
     * [[Testes API]]
-    * [[Testes de Performance]]
+    * [[Testes Performance]]
   * [[Execuções Automatizadas]]
     * [[Épico1: Gerenciamento de Usuários]]
     * [[Épico2: Gerenciamento de Despesas Fixas]]
