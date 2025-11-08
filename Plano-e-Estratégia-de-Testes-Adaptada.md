@@ -205,7 +205,7 @@ Test Charter 5
 
 | Dado | Tipo | Responsável | Status |
 |-------|------|--------------|---------|
-| Testes Manuais e Automatizados | API/Swagger | Ana Cláudia Coelho | In Progress |
+| Login com senha válidos  | Configuração (Para Teste de Performance) | Ana Cláudia Coelho | Done |
 
 ---
 
